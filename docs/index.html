@@ -450,7 +450,7 @@
         <div class="logo-badge">AI</div>
         <div>
           <h1>最新AI系ニュースまとめ</h1>
-          <div class="updated-text">更新: 2026/12/29 12:05 (全18件)</div>
+          <div class="updated-text">更新: 2026/12/30 10:25 (全22件)</div>
         </div>
       </div>
       <div class="header-actions">
@@ -467,16 +467,21 @@
     </a>
     <a href="#unread" class="tab-item active" onclick="switchTab(event, 'unread')">
       <span>未読</span>
-      <span class="tab-badge" id="badge-unread">18</span>
+      <span class="tab-badge" id="badge-unread">22</span>
+    </a>
+    <a href="#site-Hacker_News__AI_Top_" class="tab-item" onclick="switchTab(event, 'site-Hacker_News__AI_Top_')">
+      <span>Hacker News (AI Top)</span>
+      <span class="cat-label">[開発]</span>
+      <span class="tab-badge">4</span>
     </a>
     <a href="#site-ITmedia_AI_" class="tab-item" onclick="switchTab(event, 'site-ITmedia_AI_')">
       <span>ITmedia AI+</span>
       <span class="cat-label">[国内]</span>
       <span class="tab-badge">4</span>
     </a>
-    <a href="#site-Anthropic__________" class="tab-item" onclick="switchTab(event, 'site-Anthropic__________')">
-      <span>Anthropic関連（海外メディア）</span>
-      <span class="cat-label">[海外]</span>
+    <a href="#site-GIZMODO_Japan" class="tab-item" onclick="switchTab(event, 'site-GIZMODO_Japan')">
+      <span>GIZMODO Japan</span>
+      <span class="cat-label">[国内]</span>
       <span class="tab-badge">4</span>
     </a>
     <a href="#site-Zenn__AI_Topic_" class="tab-item" onclick="switchTab(event, 'site-Zenn__AI_Topic_')">
@@ -484,20 +489,15 @@
       <span class="cat-label">[開発]</span>
       <span class="tab-badge">4</span>
     </a>
-    <a href="#site-Hacker_News__AI_Top_" class="tab-item" onclick="switchTab(event, 'site-Hacker_News__AI_Top_')">
-      <span>Hacker News (AI Top)</span>
-      <span class="cat-label">[開発]</span>
-      <span class="tab-badge">4</span>
-    </a>
-    <a href="#site-GIZMODO_Japan" class="tab-item" onclick="switchTab(event, 'site-GIZMODO_Japan')">
-      <span>GIZMODO Japan</span>
-      <span class="cat-label">[国内]</span>
-      <span class="tab-badge">1</span>
-    </a>
     <a href="#site-PIVOT__AI________" class="tab-item" onclick="switchTab(event, 'site-PIVOT__AI________')">
       <span>PIVOT (AI・ビジネス速報)</span>
       <span class="cat-label">[国内]</span>
-      <span class="tab-badge">1</span>
+      <span class="tab-badge">2</span>
+    </a>
+    <a href="#site-arXiv_cs_AI" class="tab-item" onclick="switchTab(event, 'site-arXiv_cs_AI')">
+      <span>arXiv cs.AI</span>
+      <span class="cat-label">[論文]</span>
+      <span class="tab-badge">4</span>
     </a>
     <a href="#read" class="tab-item" onclick="switchTab(event, 'read')">
       <span>既読</span>
@@ -513,399 +513,487 @@
 
     <div id="articlesList">
 
-      <article class="article-card featured-pick" id="card-e6e3c21f74d44b9dddd38e2f8cb39a46" data-id="e6e3c21f74d44b9dddd38e2f8cb39a46" data-source="site-ITmedia_AI_" data-score="4" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">国内</span>
-            <span class="source-tag">ITmedia AI+</span>
-            <span>12/29 02:54</span>
-          </div>
-          <div class="stars-badge" title="注目度 4/5">
-            <span>★★★★☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明</h2>
-        <p class="card-summary">Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。</p>
-        <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#ITmedia</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('e6e3c21f74d44b9dddd38e2f8cb39a46', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004472/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('e6e3c21f74d44b9dddd38e2f8cb39a46')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card featured-pick" id="card-9bc6fada65daa432413a525e6c2ddf55" data-id="9bc6fada65daa432413a525e6c2ddf55" data-source="site-Anthropic__________" data-score="4" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">海外</span>
-            <span class="source-tag">Anthropic関連（海外メディア）</span>
-            <span>12/29 02:03</span>
-          </div>
-          <div class="stars-badge" title="注目度 4/5">
-            <span>★★★★☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">Anthropicは科学者の研究を利用しながら彼らの研究を妨害 - 조선일보</h2>
-        <p class="card-summary">Anthropicが科学者の研究を利用しながら研究を妨害 조선일보</p>
-        <div class="tags-row"><span class="tag-badge">#海外</span><span class="tag-badge">#Anthropic関連（海外メディア）</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('9bc6fada65daa432413a525e6c2ddf55', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHcwQ1FtRGFmSmEyeEtDV3pRQzNiR2picS05Wko3UkFDVkVlZ0FOLUIyYkY2VS1JeFRGSF9nUzRTMkRaU2dCQWJxT0hZalZoejlsUTlYT0ZtZ01FOGUxM1NEcE13a0FEMTJpTm5vaDdsbDRTYzZYUnc1ejVkb0REOGI2SWllQ3RL?oc=5" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('9bc6fada65daa432413a525e6c2ddf55')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card featured-pick" id="card-33515103643069335dd2df006ba8b315" data-id="33515103643069335dd2df006ba8b315" data-source="site-Anthropic__________" data-score="5" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">海外</span>
-            <span class="source-tag">Anthropic関連（海外メディア）</span>
-            <span>12/29 02:03</span>
-          </div>
-          <div class="stars-badge" title="注目度 5/5">
-            <span>★★★★★</span>
-          </div>
-        </div>
-        <h2 class="card-title">StartLux、Anthropic を除くライセンスで AI ソフトウェア コードをリリース - Superpower Daily</h2>
-        <p class="card-summary">StartLux、Anthropic Superpower Daily を除くライセンスで AI ソフトウェア コードをリリース</p>
-        <div class="tags-row"><span class="tag-badge">#海外</span><span class="tag-badge">#Anthropic関連（海外メディア）</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('33515103643069335dd2df006ba8b315', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPdy1La0ZnQzBXR2FWOVA0OXExMnZ3SENfdHJyeTVSbUlRVk4xRjZTMEFXQkMxYmhmTEs1TE5YTmR1Q2JWSXM3RG5CQ1U4UU1SUUt2MkFQX2NOTG9TQTJWOFJFRXRnSDlKQ3ZlVDhvYnRDTnpGZEdKSnlsS25qRVpyWUJoZlc0MGJYTDRjbFo0UElXRTYwMlRFUVhRTHJ2TG1xQzdhOE5R?oc=5" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('33515103643069335dd2df006ba8b315')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card " id="card-87b1de2acd822fe2c9e75594e4fb9df2" data-id="87b1de2acd822fe2c9e75594e4fb9df2" data-source="site-Zenn__AI_Topic_" data-score="3" data-featured="false">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">開発</span>
-            <span class="source-tag">Zenn (AI Topic)</span>
-            <span>12/29 01:47</span>
-          </div>
-          <div class="stars-badge" title="注目度 3/5">
-            <span>★★★☆☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">十年前の判断を、その時点のまま再現できるか</h2>
-        <p class="card-summary">品質監査の場面を思い浮かべてほしい。監査員が古い図面を指して聞く。「2016年、この部品の公差を緩めたのはなぜですか。当時の受入基準では、どう扱われていたのですか」。 答える側の困り方は、だいたい決まっている。当時の担当者はすでに退職している。残っているのは共有フォルダのExcelと、チャットツールのログだけだ。手順書は何度も改訂されていて、画面に出てくるのは現在の版ばかり。当時、例外が承認されていたのかどうかは、今の資料からは判別できない。 記録がないのではない。記録はある。足りないのは「その時点で何が有効だったか」を切り取って見せる手段だ。 監査と法務の観点から、過去の判断を再現する...</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('87b1de2acd822fe2c9e75594e4fb9df2', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://zenn.dev/zeroos_fidwell/articles/point-in-time-audit-lmosexit" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('87b1de2acd822fe2c9e75594e4fb9df2')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card " id="card-a9d11a1caae39b420c65a1ea87447313" data-id="a9d11a1caae39b420c65a1ea87447313" data-source="site-Zenn__AI_Topic_" data-score="3" data-featured="false">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">開発</span>
-            <span class="source-tag">Zenn (AI Topic)</span>
-            <span>12/29 01:44</span>
-          </div>
-          <div class="stars-badge" title="注目度 3/5">
-            <span>★★★☆☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">リポジトリを丸ごとAIに渡す前に。Repomixを実際に触って、トークン・秘密情報・圧縮の勘所を確かめた</h2>
-        <p class="card-summary">PR：この記事にはAmazonアフィリエイトリンクを含みます。 こんにちは。私は、コードをAIに読んでもらうときに、ファイルを開いては貼り、開いては貼り、という作業を何度も繰り返してきました。1ファイルだけならそれで済むのですが、「このリポジトリ全体の設計を見てほしい」「リファクタリングの当たりをつけてほしい」となると、話が変わります。どのファイルを渡すかで答えが変わってしまいますし、肝心の設定ファイルやREADMEを渡し忘れることもあります。 そこで今回触ってみたのが、Repomixです。リポジトリ全体を、LLMに渡しやすい単一ファイルにpackするOSSです。公式READMEの言い方...</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('a9d11a1caae39b420c65a1ea87447313', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://zenn.dev/lonebula/articles/repomix-pack-codebase-for-llm" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('a9d11a1caae39b420c65a1ea87447313')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card featured-pick" id="card-cb3119e9f402000a81b1920c189d8f0a" data-id="cb3119e9f402000a81b1920c189d8f0a" data-source="site-Zenn__AI_Topic_" data-score="4" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">開発</span>
-            <span class="source-tag">Zenn (AI Topic)</span>
-            <span>12/29 01:42</span>
-          </div>
-          <div class="stars-badge" title="注目度 4/5">
-            <span>★★★★☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">Grok 4.8 速報と AA ベンチマーク｜Musk の発言</h2>
-        <p class="card-summary">この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです。 Grok 4.8 はまだプレビュー段階ですが、12 月 27 日に手がかりが増えました。Elon Musk は X で「Grok 4.8 is bearing Neon on several benchmarks」と述べ、報道された Neon 2 の数字が正しければ、xAI には 3.6T モデルが必要になるかもしれないと付け加えました。その後、共有したグラフを「last AA benchmarks」と説明し、その後も多くの改善を行ったと述べています。 これは注目すべきシグナルですが、リリース確認ではありま...</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('cb3119e9f402000a81b1920c189d8f0a', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://zenn.dev/modelflare_dev/articles/2a06ed44473c09" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('cb3119e9f402000a81b1920c189d8f0a')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card featured-pick" id="card-8e40ac40f9e44d847dd27d452b82c92c" data-id="8e40ac40f9e44d847dd27d452b82c92c" data-source="site-Anthropic__________" data-score="4" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">海外</span>
-            <span class="source-tag">Anthropic関連（海外メディア）</span>
-            <span>12/29 01:34</span>
-          </div>
-          <div class="stars-badge" title="注目度 4/5">
-            <span>★★★★☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">Anthropic、来年販売と安全性で厳しい監視に直面 - Bloomberg</h2>
-        <p class="card-summary">Anthropic、売上高と安全性に関して来年から厳しい監視に直面する ブルームバーグ</p>
-        <div class="tags-row"><span class="tag-badge">#海外</span><span class="tag-badge">#Anthropic関連（海外メディア）</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('8e40ac40f9e44d847dd27d452b82c92c', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('8e40ac40f9e44d847dd27d452b82c92c')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card featured-pick" id="card-1b0bd2b1a1e53366295d6b99761c661c" data-id="1b0bd2b1a1e53366295d6b99761c661c" data-source="site-Zenn__AI_Topic_" data-score="4" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">開発</span>
-            <span class="source-tag">Zenn (AI Topic)</span>
-            <span>12/29 01:30</span>
-          </div>
-          <div class="stars-badge" title="注目度 4/5">
-            <span>★★★★☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">Claude Code は同時に何本回せるか ― 1本半で5時間枠が尽きた話と、緑のまま古い計器</h2>
-        <p class="card-summary">家の機械で動く Claude Code を、スマホから何本も並べて回す画面を作りました。最初は5〜15本を同時に回すつもりでした。メモリは余裕（1本約287MB、15本でも4.3GB、空き13.7GB）。足りなかったのは利用枠の方で、本気で回すと1本半で5時間の枠を食い切る計算でした。残りを見る計器は103時間前の数字のまま「正常」と出ていて、使用率4%の表示は本当は41%。DeepSeekに向けたはずのセッションに答えていたのはClaudeのOpusで、「家の中だけだから安全」という前提も、1行の変更で崩れました。測って分かった事と、作りながら起きた事故の記録です。 スマホから、家の機...</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('1b0bd2b1a1e53366295d6b99761c661c', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('1b0bd2b1a1e53366295d6b99761c661c')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card featured-pick" id="card-c41c440b86bcdbd478a5bdc28f296f9d" data-id="c41c440b86bcdbd478a5bdc28f296f9d" data-source="site-Hacker_News__AI_Top_" data-score="4" data-featured="true">
+      <article class="article-card featured-pick" id="card-46a312cabf7c4db9dfc94a6dd85a12ef" data-id="46a312cabf7c4db9dfc94a6dd85a12ef" data-source="site-Hacker_News__AI_Top_" data-score="3" data-featured="true">
         <div class="meta-row">
           <div class="source-group">
             <span class="category-tag">開発</span>
             <span class="source-tag">Hacker News (AI Top)</span>
-            <span>12/29 01:18</span>
+            <span>12/30 00:04</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">おっと、彼らはまたやってしまった</h2>
+        <p class="card-summary">記事URL: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6 コメントURL: https://news.ycombinator.com/item?id=51112272 ポイント: 13 # コメント数: 2</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('46a312cabf7c4db9dfc94a6dd85a12ef', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('46a312cabf7c4db9dfc94a6dd85a12ef')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card featured-pick" id="card-a43b2658697cdcd1047bbe787a2450a0" data-id="a43b2658697cdcd1047bbe787a2450a0" data-source="site-ITmedia_AI_" data-score="4" data-featured="true">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">国内</span>
+            <span class="source-tag">ITmedia AI+</span>
+            <span>12/30 00:00</span>
           </div>
           <div class="stars-badge" title="注目度 4/5">
             <span>★★★★☆</span>
           </div>
         </div>
-        <h2 class="card-title">クロードから不正防止テストを削除する</h2>
-        <p class="card-summary">記事URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude コメントURL: https://news.ycombinator.com/item?id=51097445 ポイント: 97 コメント数: 76</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
+        <h2 class="card-title">米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で</h2>
+        <p class="card-summary">米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。</p>
+        <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#ITmedia</span></div>
         <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('c41c440b86bcdbd478a5bdc28f296f9d', event)">
+          <button class="read-toggle-btn" onclick="toggleRead('a43b2658697cdcd1047bbe787a2450a0', event)">
             <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
           </button>
-          <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('c41c440b86bcdbd478a5bdc28f296f9d')">元記事を読む →</a>
+          <a href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('a43b2658697cdcd1047bbe787a2450a0')">元記事を読む →</a>
         </div>
       </article>
 
-      <article class="article-card featured-pick" id="card-9c14541115ec77c6132c4aa05546b981" data-id="9c14541115ec77c6132c4aa05546b981" data-source="site-Anthropic__________" data-score="5" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">海外</span>
-            <span class="source-tag">Anthropic関連（海外メディア）</span>
-            <span>12/29 01:02</span>
-          </div>
-          <div class="stars-badge" title="注目度 5/5">
-            <span>★★★★★</span>
-          </div>
-        </div>
-        <h2 class="card-title">Anthropic のアディ・オスマニ氏、クロードのデスクトップ データ テストが過剰だと批判 - Unite.AI</h2>
-        <p class="card-summary">Anthropic のアディ・オスマニ氏、クロードのデスクトップ データ テストに熱中しすぎている Unite.AI を批判</p>
-        <div class="tags-row"><span class="tag-badge">#海外</span><span class="tag-badge">#Anthropic関連（海外メディア）</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('9c14541115ec77c6132c4aa05546b981', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNR3R3a1dyY1BkbjBvczduU1ZCaHlqeDMxUnAzQXpETFNsNF81LV9SRGR3bnRRWEp3OXV5TU0xY0d2NTJQN28tWGNrbEN1MTJabHA5Z0hLN0MyaHVyZVRqZXR2NGJmTEhvRVRRWEZXVlFmLWpLeXpHVEtzTlJISUlvR0ZBYW1YMmxxNk1aQnAzNnU?oc=5" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('9c14541115ec77c6132c4aa05546b981')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card " id="card-ead6feb0a897a3650d920a84f3a2293d" data-id="ead6feb0a897a3650d920a84f3a2293d" data-source="site-ITmedia_AI_" data-score="3" data-featured="false">
+      <article class="article-card featured-pick" id="card-867c77b906d3e9aae8c0f0bc75a47c15" data-id="867c77b906d3e9aae8c0f0bc75a47c15" data-source="site-ITmedia_AI_" data-score="3" data-featured="true">
         <div class="meta-row">
           <div class="source-group">
             <span class="category-tag">国内</span>
             <span class="source-tag">ITmedia AI+</span>
-            <span>12/28 23:00</span>
+            <span>12/29 23:00</span>
           </div>
           <div class="stars-badge" title="注目度 3/5">
             <span>★★★☆☆</span>
           </div>
         </div>
-        <h2 class="card-title">「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか</h2>
-        <p class="card-summary">2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。</p>
+        <h2 class="card-title">半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】</h2>
+        <p class="card-summary">AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。</p>
         <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#ITmedia</span></div>
         <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('ead6feb0a897a3650d920a84f3a2293d', event)">
+          <button class="read-toggle-btn" onclick="toggleRead('867c77b906d3e9aae8c0f0bc75a47c15', event)">
             <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
           </button>
-          <a href="https://www.itmedia.co.jp/business/articles/2612/29/news014.html" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('ead6feb0a897a3650d920a84f3a2293d')">元記事を読む →</a>
+          <a href="https://www.itmedia.co.jp/business/articles/2612/30/news017.html" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('867c77b906d3e9aae8c0f0bc75a47c15')">元記事を読む →</a>
         </div>
       </article>
 
-      <article class="article-card " id="card-a0a30a72fdd472f172cfabfff81d1946" data-id="a0a30a72fdd472f172cfabfff81d1946" data-source="site-ITmedia_AI_" data-score="3" data-featured="false">
+      <article class="article-card featured-pick" id="card-3a51ef5a2070fc198eac74ebe853f80c" data-id="3a51ef5a2070fc198eac74ebe853f80c" data-source="site-ITmedia_AI_" data-score="3" data-featured="true">
         <div class="meta-row">
           <div class="source-group">
             <span class="category-tag">国内</span>
             <span class="source-tag">ITmedia AI+</span>
-            <span>12/28 23:00</span>
+            <span>12/29 23:00</span>
           </div>
           <div class="stars-badge" title="注目度 3/5">
             <span>★★★☆☆</span>
           </div>
         </div>
-        <h2 class="card-title">2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る</h2>
-        <p class="card-summary">ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。</p>
+        <h2 class="card-title">ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体</h2>
+        <p class="card-summary">AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。</p>
         <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#ITmedia</span></div>
         <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('a0a30a72fdd472f172cfabfff81d1946', event)">
+          <button class="read-toggle-btn" onclick="toggleRead('3a51ef5a2070fc198eac74ebe853f80c', event)">
             <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
           </button>
-          <a href="https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('a0a30a72fdd472f172cfabfff81d1946')">元記事を読む →</a>
+          <a href="https://www.itmedia.co.jp/business/articles/2612/30/news007.html" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('3a51ef5a2070fc198eac74ebe853f80c')">元記事を読む →</a>
         </div>
       </article>
 
-      <article class="article-card " id="card-cc31164bee3534fb90ceb187587e20bf" data-id="cc31164bee3534fb90ceb187587e20bf" data-source="site-ITmedia_AI_" data-score="3" data-featured="false">
+      <article class="article-card " id="card-4a6cc91560f82629704689985768c9b4" data-id="4a6cc91560f82629704689985768c9b4" data-source="site-ITmedia_AI_" data-score="3" data-featured="false">
         <div class="meta-row">
           <div class="source-group">
             <span class="category-tag">国内</span>
             <span class="source-tag">ITmedia AI+</span>
-            <span>12/28 23:00</span>
+            <span>12/29 23:00</span>
           </div>
           <div class="stars-badge" title="注目度 3/5">
             <span>★★★☆☆</span>
           </div>
         </div>
-        <h2 class="card-title">中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明</h2>
-        <p class="card-summary">LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。</p>
+        <h2 class="card-title">【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説</h2>
+        <p class="card-summary">2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。</p>
         <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#ITmedia</span></div>
         <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('cc31164bee3534fb90ceb187587e20bf', event)">
+          <button class="read-toggle-btn" onclick="toggleRead('4a6cc91560f82629704689985768c9b4', event)">
             <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
           </button>
-          <a href="https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('cc31164bee3534fb90ceb187587e20bf')">元記事を読む →</a>
+          <a href="https://www.itmedia.co.jp/business/articles/2612/30/news001.html" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('4a6cc91560f82629704689985768c9b4')">元記事を読む →</a>
         </div>
       </article>
 
-      <article class="article-card " id="card-5fb1bd80b4c20b906473880ac35dca97" data-id="5fb1bd80b4c20b906473880ac35dca97" data-source="site-GIZMODO_Japan" data-score="3" data-featured="false">
+      <article class="article-card " id="card-50c74d48d4c6ddda4996d4c938720f47" data-id="50c74d48d4c6ddda4996d4c938720f47" data-source="site-GIZMODO_Japan" data-score="3" data-featured="false">
         <div class="meta-row">
           <div class="source-group">
             <span class="category-tag">国内</span>
             <span class="source-tag">GIZMODO Japan</span>
-            <span>12/28 23:00</span>
+            <span>12/29 23:00</span>
           </div>
           <div class="stars-badge" title="注目度 3/5">
             <span>★★★☆☆</span>
           </div>
         </div>
-        <h2 class="card-title">Google、来年は検索結果に会話形式で広告を入れてくるやも？</h2>
-        <p class="card-summary">Googleが、AIによる検索概要や会話形式の回答内に広告を挿入する新フォーマットをテスト中。</p>
+        <h2 class="card-title">裸のような不思議な着心地。真夏に着倒した「ACG ラディカル エアフロー」</h2>
+        <p class="card-summary">NIKE ACG Radical AirFlow NXTは、50人のアスリートが1,000時間テストした長袖ランニングウェア。オープンホール構造とエアダクトにより走るほど風が抜け、夏の走りを快適に変える。</p>
         <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#GIZMODO</span></div>
         <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('5fb1bd80b4c20b906473880ac35dca97', event)">
+          <button class="read-toggle-btn" onclick="toggleRead('50c74d48d4c6ddda4996d4c938720f47', event)">
             <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
           </button>
-          <a href="https://www.gizmodo.jp/article/2612-google-conversational-ads-ai-search/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('5fb1bd80b4c20b906473880ac35dca97')">元記事を読む →</a>
+          <a href="https://www.gizmodo.jp/article/acg-radical-airflow-review/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('50c74d48d4c6ddda4996d4c938720f47')">元記事を読む →</a>
         </div>
       </article>
 
-      <article class="article-card featured-pick" id="card-4565a6f70d9201857c6cf9a78fb3be93" data-id="4565a6f70d9201857c6cf9a78fb3be93" data-source="site-Hacker_News__AI_Top_" data-score="4" data-featured="true">
+      <article class="article-card " id="card-194ef4c6f2dd175669f7479fba6002e0" data-id="194ef4c6f2dd175669f7479fba6002e0" data-source="site-GIZMODO_Japan" data-score="3" data-featured="false">
         <div class="meta-row">
           <div class="source-group">
-            <span class="category-tag">開発</span>
-            <span class="source-tag">Hacker News (AI Top)</span>
-            <span>12/28 20:36</span>
-          </div>
-          <div class="stars-badge" title="注目度 4/5">
-            <span>★★★★☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">Claude Desktop の隠しデバイス チェックがコンピュータ上で実行されたかどうかを確認します。</h2>
-        <p class="card-summary">記事URL: https://github.com/LayoutXML/Umber-Finch-check コメントURL: https://news.ycombinator.com/item?id=51093851 ポイント: 733 # コメント: 258</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('4565a6f70d9201857c6cf9a78fb3be93', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('4565a6f70d9201857c6cf9a78fb3be93')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card featured-pick" id="card-99c95dc0cb9006c95f42d01e9a69f0ce" data-id="99c95dc0cb9006c95f42d01e9a69f0ce" data-source="site-Hacker_News__AI_Top_" data-score="4" data-featured="true">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">開発</span>
-            <span class="source-tag">Hacker News (AI Top)</span>
-            <span>12/28 20:36</span>
-          </div>
-          <div class="stars-badge" title="注目度 4/5">
-            <span>★★★★☆</span>
-          </div>
-        </div>
-        <h2 class="card-title">デクロードの時間だ</h2>
-        <p class="card-summary">記事URL: https://de-claude.net/ コメントURL: https://news.ycombinator.com/item?id=51093837 ポイント: 1307 # コメント: 289</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
-        <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('99c95dc0cb9006c95f42d01e9a69f0ce', event)">
-            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
-          </button>
-          <a href="https://de-claude.net/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('99c95dc0cb9006c95f42d01e9a69f0ce')">元記事を読む →</a>
-        </div>
-      </article>
-
-      <article class="article-card " id="card-f61971674e15049cb5230182237644f7" data-id="f61971674e15049cb5230182237644f7" data-source="site-Hacker_News__AI_Top_" data-score="3" data-featured="false">
-        <div class="meta-row">
-          <div class="source-group">
-            <span class="category-tag">開発</span>
-            <span class="source-tag">Hacker News (AI Top)</span>
-            <span>12/28 20:35</span>
+            <span class="category-tag">国内</span>
+            <span class="source-tag">GIZMODO Japan</span>
+            <span>12/29 23:00</span>
           </div>
           <div class="stars-badge" title="注目度 3/5">
             <span>★★★☆☆</span>
           </div>
         </div>
-        <h2 class="card-title">Show HN: ヨットの乗組員と船長を学ぶ - 理論と 3D 模擬演習</h2>
-        <p class="card-summary">記事URL: https://yacht-simulator.up.railway.app コメントURL: https://news.ycombinator.com/item?id=51093827 ポイント: 60 # コメント: 10</p>
-        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
+        <h2 class="card-title">ジョブズはブチギレるかもしれないけど、コクヨの「貼るポーチ」便利だったよ</h2>
+        <p class="card-summary">コクヨの「貼るポーチ」をMacBook Airに貼り付けて1カ月使用したレビュー。S・M・Lの3サイズ展開で、厚さ13mmのメッシュ素材に小物を収納できる一方、ディスプレイの重量負荷や強力な粘着シートの注意点もリアルにつづる。</p>
+        <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#GIZMODO</span></div>
         <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('f61971674e15049cb5230182237644f7', event)">
+          <button class="read-toggle-btn" onclick="toggleRead('194ef4c6f2dd175669f7479fba6002e0', event)">
             <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
           </button>
-          <a href="https://yacht-simulator.up.railway.app" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('f61971674e15049cb5230182237644f7')">元記事を読む →</a>
+          <a href="https://www.gizmodo.jp/article/kokuyo-haru-pouch-review/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('194ef4c6f2dd175669f7479fba6002e0')">元記事を読む →</a>
         </div>
       </article>
 
-      <article class="article-card " id="card-233fb90e187b615ac58da7fa0d600d48" data-id="233fb90e187b615ac58da7fa0d600d48" data-source="site-PIVOT__AI________" data-score="4" data-featured="false">
+      <article class="article-card " id="card-d7ccc01c58d8555f171daab585b90921" data-id="d7ccc01c58d8555f171daab585b90921" data-source="site-Hacker_News__AI_Top_" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">開発</span>
+            <span class="source-tag">Hacker News (AI Top)</span>
+            <span>12/29 20:50</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">HN に質問: 短くても情報が詰まった最高の本は何ですか?</h2>
+        <p class="card-summary">たとえば、私が出会った本当に素晴らしいと思った本は、『The Machinery of Life』と呼ばれるものです。これは基本的に、タンパク質がどのように作られるのか、そして多くのさまざまな細胞の機械/プロセスが、大量の視覚化とともに約150ページで説明されています。このような本で、情報量は多くても短いものは他にありません。</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('d7ccc01c58d8555f171daab585b90921', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://news.ycombinator.com/item?id=51109767" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('d7ccc01c58d8555f171daab585b90921')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-5008a886173f082fdad266856b986bab" data-id="5008a886173f082fdad266856b986bab" data-source="site-Hacker_News__AI_Top_" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">開発</span>
+            <span class="source-tag">Hacker News (AI Top)</span>
+            <span>12/29 17:06</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">QRコードを開発した日本のエンジニアは、父親と一緒に囲碁ボードゲームからインスピレーションを得た</h2>
+        <p class="card-summary">記事URL： https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c コメントURL： https://news.ycombinator.com/item?id=51106581 ポイント： 150 コメント数： 15</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('5008a886173f082fdad266856b986bab', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('5008a886173f082fdad266856b986bab')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-6fd7d68b957706abacdd5c3eeab37c14" data-id="6fd7d68b957706abacdd5c3eeab37c14" data-source="site-Hacker_News__AI_Top_" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">開発</span>
+            <span class="source-tag">Hacker News (AI Top)</span>
+            <span>12/29 15:45</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">Marlin-4B、115T/s で Mistral 24B および Gemma 12B を上回る 2.6 GB モデル</h2>
+        <p class="card-summary">記事URL: https://github.com/simeronAI/marlin コメントURL: https://news.ycombinator.com/item?id=51105330 ポイント: 444 # コメント: 115</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Hacker</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('6fd7d68b957706abacdd5c3eeab37c14', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('6fd7d68b957706abacdd5c3eeab37c14')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-d1b9779948818ec5fa23654981116579" data-id="d1b9779948818ec5fa23654981116579" data-source="site-Zenn__AI_Topic_" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">開発</span>
+            <span class="source-tag">Zenn (AI Topic)</span>
+            <span>12/29 13:47</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">ソフトウェアエンジニアのためのPhysical AI入門 ― 技術スタックの全体像と、最初の一歩</h2>
+        <p class="card-summary">最近、Physical AI（フィジカルAI）という言葉を耳にする機会が増えました。自動運転、産業用ロボット、ヒューマノイドなど、AIが物理世界で働くことへの関心が高まっています。 一方で、ソフトウェアエンジニアの視点からこの分野を見たとき、実際にロボットを動かすためには何が必要で、どのような技術がどこで使われているのか、全体像をつかむのは意外と難しいのではないでしょうか。 本記事では、ロボティクスに興味はあるものの、まだ本格的に触れたことがないソフトウェアエンジニアに向けて、以下の内容を整理します。 Physical AIとは何か、どのような分野に応用されるのか ロボットの身体と、それ...</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('d1b9779948818ec5fa23654981116579', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://zenn.dev/gakutofurukawa/articles/physical-ai-for-software-engineers" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('d1b9779948818ec5fa23654981116579')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-d092535aac7fee91ccc1e662b45fb1ac" data-id="d092535aac7fee91ccc1e662b45fb1ac" data-source="site-Zenn__AI_Topic_" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">開発</span>
+            <span class="source-tag">Zenn (AI Topic)</span>
+            <span>12/29 13:30</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">Google ADK 2系の教科書 — 評価しながら作るAIエージェント</h2>
+        <p class="card-summary">GoogleのAgent Development Kit（ADK）2系で、業務に使えるAIエージェントを作り、評価し、Google Cloudで運用するまでを解説します。</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('d092535aac7fee91ccc1e662b45fb1ac', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://zenn.dev/chameleon/books/google-adk-2-textbook" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('d092535aac7fee91ccc1e662b45fb1ac')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-f7b57eba615d967e904c3fc4f6863003" data-id="f7b57eba615d967e904c3fc4f6863003" data-source="site-Zenn__AI_Topic_" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">開発</span>
+            <span class="source-tag">Zenn (AI Topic)</span>
+            <span>12/29 13:28</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">SAP Cloud × AI コンサル実務の虎の巻 第5巻 ― 調達・在庫・販売</h2>
+        <p class="card-summary">仕入、受入、在庫、販売、請求、返品をつなぎ、数量・金額・会計への影響をAIと検証する。 全巻無料のシリーズです。SAP非公式教材。</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('f7b57eba615d967e904c3fc4f6863003', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://zenn.dev/dantarg/books/sap-public-cloud-ai-v05" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('f7b57eba615d967e904c3fc4f6863003')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-76e1ad8e2c7cc1403f2e646a8634f05f" data-id="76e1ad8e2c7cc1403f2e646a8634f05f" data-source="site-Zenn__AI_Topic_" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">開発</span>
+            <span class="source-tag">Zenn (AI Topic)</span>
+            <span>12/29 13:15</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">LLM はトークンのベクトルの値をどうやってそろえるのか（LayerNorm）</h2>
+        <p class="card-summary">この記事では、LLM が層の中で、トークンのベクトルの値をそろえる計算を、GPT-2 を例に説明します。 例には GPT-2（OpenAI が 2019 年に公開した LLM）のいちばん小さいモデルを使います。出力は torch 2.15.0 と transformers 5.27.1 で実行した結果です。 LLM は、文字列を区切った 1 つ 1 つ（トークン）を、数の並び（ベクトル）にしてから計算します。GPT-2 では、1 トークンのベクトルは 768 個の値でできています。GPT-2 は、同じ作りの部品のまとまり（層）を 12 個並べ、ベクトルを順に通します。 GPT-2 の各層...</p>
+        <div class="tags-row"><span class="tag-badge">#開発</span><span class="tag-badge">#Zenn</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('76e1ad8e2c7cc1403f2e646a8634f05f', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://zenn.dev/dt6m6t9/articles/llm-layer-norm" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('76e1ad8e2c7cc1403f2e646a8634f05f')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-ad74891438a9f9fa30837e415c0c5752" data-id="ad74891438a9f9fa30837e415c0c5752" data-source="site-GIZMODO_Japan" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">国内</span>
+            <span class="source-tag">GIZMODO Japan</span>
+            <span>12/29 10:00</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">AmazonでiPhone Airが14万9800円。Apple初売りよりも安くてバチバチです…</h2>
+        <p class="card-summary">AmazonにてiPhone Airの256GBモデルが21％OFFの14万9800円で販売中。Apple公式の初売りセールや各種特典と比較しても安いんですよ。やるなAmazon！</p>
+        <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#GIZMODO</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('ad74891438a9f9fa30837e415c0c5752', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://www.gizmodo.jp/article/2612-amazon-iphone-air-sale/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('ad74891438a9f9fa30837e415c0c5752')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card " id="card-b33776b33fdafb4778366d0d65013759" data-id="b33776b33fdafb4778366d0d65013759" data-source="site-GIZMODO_Japan" data-score="3" data-featured="false">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">国内</span>
+            <span class="source-tag">GIZMODO Japan</span>
+            <span>12/29 09:00</span>
+          </div>
+          <div class="stars-badge" title="注目度 3/5">
+            <span>★★★☆☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">「AI都知事」の次は人型ロボットの案内係。都庁のAI化が止まらない</h2>
+        <p class="card-summary">東京都は第一本庁舎1階での案内業務に向け、石黒浩氏が社長を務めるAVITAの人型ロボット「N2H」などを選定した。2027年2月以降、日本語や英語など多言語での道案内に関する実証事業が予定されている。</p>
+        <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#GIZMODO</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('b33776b33fdafb4778366d0d65013759', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://www.gizmodo.jp/article/tochou-ai-robot-guide/" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('b33776b33fdafb4778366d0d65013759')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card featured-pick" id="card-2bb6c83f8a9b2e56c74815fab95ccdc5" data-id="2bb6c83f8a9b2e56c74815fab95ccdc5" data-source="site-PIVOT__AI________" data-score="4" data-featured="true">
         <div class="meta-row">
           <div class="source-group">
             <span class="category-tag">国内</span>
             <span class="source-tag">PIVOT (AI・ビジネス速報)</span>
-            <span>12/28 02:45</span>
+            <span>12/29 05:03</span>
           </div>
           <div class="stars-badge" title="注目度 4/5">
             <span>★★★★☆</span>
           </div>
         </div>
-        <h2 class="card-title">スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」 - ニコニコニュース</h2>
-        <p class="card-summary">スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」 ニコニコニュース</p>
+        <h2 class="card-title">世界で進むコールセンターのAI化、なぜ日本では難しいのか？ Helpfeelがビジネス映像メディア「PIVOT」に出演 - PR TIMES</h2>
+        <p class="card-summary">世界で進むコールセンターのAI化、なぜ日本では難しいのか？ Helpfeelがビジネス映像メディア「PIVOT」に出演 PR TIMES</p>
         <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#PIVOT</span></div>
         <div class="card-footer">
-          <button class="read-toggle-btn" onclick="toggleRead('233fb90e187b615ac58da7fa0d600d48', event)">
+          <button class="read-toggle-btn" onclick="toggleRead('2bb6c83f8a9b2e56c74815fab95ccdc5', event)">
             <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
           </button>
-          <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1wVEhwSEd3WDBscktuVjJGVzU5bHRmdXg4b002d19iNVc3UlJoVTJEUi1sdTIxMFhhcHh4aFZDalk3Z0hTYlFIZTdjUGpYNmZOQVNNZzBOWVYzRHBXRW9VYnZXbFJ3Qk5RTW9RZzFZeElZYlk?oc=5" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('233fb90e187b615ac58da7fa0d600d48')">元記事を読む →</a>
+          <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1qR2puc1ExVkVIU1MzbHBrRmtTYnVWeEF2SGlqNWJid21UYXBieXBYMmJfVnUtTUNkanlBVlQ4ZFVkMTJYZG9kbnIzM3RybU5CdVpkOE41RTltTGU2ZFdBV2gxU2lIS0FPcVRv?oc=5" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('2bb6c83f8a9b2e56c74815fab95ccdc5')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card featured-pick" id="card-a397c8803ca0824106313a60117ece0b" data-id="a397c8803ca0824106313a60117ece0b" data-source="site-PIVOT__AI________" data-score="4" data-featured="true">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">国内</span>
+            <span class="source-tag">PIVOT (AI・ビジネス速報)</span>
+            <span>12/29 05:03</span>
+          </div>
+          <div class="stars-badge" title="注目度 4/5">
+            <span>★★★★☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">Helpfeel、PIVOTの番組「&amp;questions」に出演 - Dellows News</h2>
+        <p class="card-summary">Helpfeel、PIVOTの番組「&amp;questions」に出演 Dellows News</p>
+        <div class="tags-row"><span class="tag-badge">#国内</span><span class="tag-badge">#PIVOT</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('a397c8803ca0824106313a60117ece0b', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE5haTllNWNDaTdFV0hwSjhpWXRLV1pmRTJMUzZLSXFHdTJpaEFxczJ5a1NrbzQ0c1VXQ29pNmVKUDVKSTRWN1Jj?oc=5" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('a397c8803ca0824106313a60117ece0b')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card featured-pick" id="card-c86f322ee005d6bb33c4c253429167f3" data-id="c86f322ee005d6bb33c4c253429167f3" data-source="site-arXiv_cs_AI" data-score="4" data-featured="true">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">論文</span>
+            <span class="source-tag">arXiv cs.AI</span>
+            <span>12/29 05:00</span>
+          </div>
+          <div class="stars-badge" title="注目度 4/5">
+            <span>★★★★☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">ReBound: 効率的な Mamba プレフィルのための読み出しを意識した境界枝刈り</h2>
+        <p class="card-summary">arXiv:2612.41482v1 発表の種類: 新しい要約: Mamba 言語モデルにより自己回帰デコーディングが効率化されますが、プレフィルは依然としてすべての層を通じてすべてのプロンプト トークンを処理します。私たちは、選択された Mamba 層をフルレングスで実行する、トレーニング不要の読み出しを意識した境界枝刈り手法である ReBound を提案します。</p>
+        <div class="tags-row"><span class="tag-badge">#論文</span><span class="tag-badge">#arXiv</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('c86f322ee005d6bb33c4c253429167f3', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://arxiv.org/abs/2612.41482" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('c86f322ee005d6bb33c4c253429167f3')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card featured-pick" id="card-2ade61581e59f59733c74dd9da6de33e" data-id="2ade61581e59f59733c74dd9da6de33e" data-source="site-arXiv_cs_AI" data-score="4" data-featured="true">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">論文</span>
+            <span class="source-tag">arXiv cs.AI</span>
+            <span>12/29 05:00</span>
+          </div>
+          <div class="stars-badge" title="注目度 4/5">
+            <span>★★★★☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">ペネロペ チェス: 勝利への 2 つの道</h2>
+        <p class="card-summary">arXiv:2612.41516v1 発表タイプ: 新しい 要約: 2013 年 2 月 14 日に元々キス チェスとして導入されたペネロペ チェスは、クイーンの初期位置が交換され、クイーンは捕らえられず無敵で、クイーンの移動力は距離に依存するチェスの変種です。</p>
+        <div class="tags-row"><span class="tag-badge">#論文</span><span class="tag-badge">#arXiv</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('2ade61581e59f59733c74dd9da6de33e', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://arxiv.org/abs/2612.41516" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('2ade61581e59f59733c74dd9da6de33e')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card featured-pick" id="card-82dd29ec3018d919b19e43f58454eeed" data-id="82dd29ec3018d919b19e43f58454eeed" data-source="site-arXiv_cs_AI" data-score="4" data-featured="true">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">論文</span>
+            <span class="source-tag">arXiv cs.AI</span>
+            <span>12/29 05:00</span>
+          </div>
+          <div class="stars-badge" title="注目度 4/5">
+            <span>★★★★☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">正確な実証証明、平等性の特徴付け、循環不等式のリーン 4 形式的証明: DMVK 検証カーネルの機能主導のアップグレードのケース スタディ</h2>
+        <p class="card-summary">arXiv:2612.41536v1 発表タイプ: 新しい 要約: x^2+y^2+z^2=12 を満たす非負の実数 x、y、z に対する巡回不等式 (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) &gt;= 3/2 の厳密な証明を提示します。証明では、最初の o に正規化した後、制約付きの Positivstellensatz 証明書を使用します。</p>
+        <div class="tags-row"><span class="tag-badge">#論文</span><span class="tag-badge">#arXiv</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('82dd29ec3018d919b19e43f58454eeed', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://arxiv.org/abs/2612.41536" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('82dd29ec3018d919b19e43f58454eeed')">元記事を読む →</a>
+        </div>
+      </article>
+
+      <article class="article-card featured-pick" id="card-3e4a64ede71d6bf4e21d9f441637911c" data-id="3e4a64ede71d6bf4e21d9f441637911c" data-source="site-arXiv_cs_AI" data-score="4" data-featured="true">
+        <div class="meta-row">
+          <div class="source-group">
+            <span class="category-tag">論文</span>
+            <span class="source-tag">arXiv cs.AI</span>
+            <span>12/29 05:00</span>
+          </div>
+          <div class="stars-badge" title="注目度 4/5">
+            <span>★★★★☆</span>
+          </div>
+        </div>
+        <h2 class="card-title">AI 支援によるパーソナライズされたヨガ – ホリスティックな個人と公衆の健康を改善するための課題と機会</h2>
+        <p class="card-summary">arXiv:2612.41541v1 発表の種類: 新規 要約: この青空論文では、AI 研究者がヨガでヘルスケアに大きな影響を与えるための課題と機会を特定します。ヨガは、全体的な健康のために姿勢、呼吸、瞑想を組み合わせた世界的に認められた実践です。しかし</p>
+        <div class="tags-row"><span class="tag-badge">#論文</span><span class="tag-badge">#arXiv</span></div>
+        <div class="card-footer">
+          <button class="read-toggle-btn" onclick="toggleRead('3e4a64ede71d6bf4e21d9f441637911c', event)">
+            <span class="read-icon">✓</span> <span class="read-text">既読にする</span>
+          </button>
+          <a href="https://arxiv.org/abs/2612.41541" target="_blank" rel="noopener noreferrer" class="origin-link" onclick="markRead('3e4a64ede71d6bf4e21d9f441637911c')">元記事を読む →</a>
         </div>
       </article>
     </div>
